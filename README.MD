@@ -2,10 +2,10 @@
   <img src="./assets/cover.webp" alt="Capa do podcast O Udon de Comer na Rua" width="300">
 </p>
 
-<h1 align="center">🍜 O Udon de Comer na Rua</h1>
+<h1 align="center">Projeto Podcast Gerado por I.A.s</h1>
 
 <p align="center">
-  Um podcast criado com I.A. sobre comidas típicas do Japão
+  O Udon de comer na rua
 </p>
 
 <p align="center">
